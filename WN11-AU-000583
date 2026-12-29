@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    This PowerShell script ensures that Windows 11 is configured to audit handle manipulation failures.
+    This PowerShell command ensures that Windows 11 is configured to audit handle manipulation failures.
 
 .NOTES
     Author          : Greg Puncheon
