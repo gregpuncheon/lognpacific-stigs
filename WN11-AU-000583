@@ -1,0 +1,32 @@
+<#
+.SYNOPSIS
+    This PowerShell script ensures that Windows 11 is configured to audit handle manipulation failures.
+
+.NOTES
+    Author          : Greg Puncheon
+    LinkedIn        : linkedin.com/in/joshmadakor/
+    GitHub          : github.com/joshmadakor1
+    Date Created    : 2026-12-29
+    Last Modified   : 2026-12-29
+    Version         : 1.0
+    CVEs            : N/A
+    Plugin IDs      : N/A
+    STIG-ID         : WN11-AU-000583
+    Documentation   : https://stigaview.com/products/win11/v2r7/WN11-AU-000500/
+
+.TESTED ON
+    Date(s) Tested  : 
+    Tested By       : 
+    Systems Tested  : Microsoft Home
+    PowerShell Ver. : 
+
+.USAGE
+   Windows Home has no built-in screen for this setting, so the manual way is to type the command yourself.  
+
+
+
+To enable audit handle manipulation failurs:  Powershell Command
+auditpol /set /subcategory:"Handle Manipulation" /failure:enable
+
+To verify: powershell command
+auditpol /get /subcategory:"Handle Manipulation"
