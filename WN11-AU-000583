@@ -25,7 +25,7 @@
 
 
 
-To enable audit handle manipulation failurs:  Powershell Command
+To enable audit handle manipulation failures:  Powershell Command
 auditpol /set /subcategory:"Handle Manipulation" /failure:enable
 
 To verify: powershell command
