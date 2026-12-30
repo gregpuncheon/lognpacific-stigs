@@ -19,13 +19,17 @@
     Systems Tested  : VM Microsoft Windows 11 Pro
     PowerShell Ver. : 
 
-.USAGE
     
 
+Powershell Command:
+$path = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Kerberos\Parameters'
+if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
+New-ItemProperty -Path $path -Name 'SupportedEncryptionTypes' -PropertyType DWord -Value 0x7ffffff8 -Force | Out-Null
+
+Powershell command to check:
+Get-ItemPropertyValue -Path $path -Name 'SupportedEncryptionTypes'
+
+Output:It should show 2147483640, which is 0x7ffffff8
 
 
-To enable audit handle manipulation failurs:  Powershell Command
-auditpol /set /subcategory:"Handle Manipulation" /failure:enable
 
-To verify: powershell command
-auditpol /get /subcategory:"Handle Manipulation"
