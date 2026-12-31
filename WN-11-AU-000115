@@ -1,0 +1,8 @@
+
+
+powershell command
+auditpol /set /subcategory:"Sensitive Privilege Use" /success:enable
+
+Powershell Command to check
+auditpol /get /subcategory:"Sensitive Privilege Use"
+should output success
