@@ -1,0 +1,11 @@
+
+
+Powershell command to Impliment
+$Path = "HKLM:\SOFTWARE\Policies\Microsoft\Windows NT\Printers"
+New-Item -Path $Path -Force | Out-Null
+New-ItemProperty -Path $Path -Name "DisableHTTPPrinting" -PropertyType DWord -Value 1 -Force
+
+Powershell command to check
+Get-ItemProperty -Path "HKLM:\SOFTWARE\Policies\Microsoft\Windows NT\Printers" -Name "DisableHTTPPrinting"
+
+your output: DisableHTTPPrinting : 1
