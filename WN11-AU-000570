@@ -19,3 +19,9 @@
     Systems Tested  : VM Microsoft Windows 11 Pro
     PowerShell Ver. : 
 
+Powershell Command
+auditpol /set /subcategory:"Detailed File Share" /failure:enable
+
+Powershell check
+auditpol /get /subcategory:"Detailed File Share"
+should output Detailed File share "Failure"
