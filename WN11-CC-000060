@@ -1,1 +1,28 @@
+<#
+.SYNOPSIS
+    This PowerShell command ensures that Windows 11 is configured to audit handle manipulation failures.
 
+.NOTES
+    Author          : Greg Puncheon
+    LinkedIn        : www.linkedin.com/in/greg-p-92555b39a
+    GitHub          : https://github.com/gregpuncheon
+    Date Created    : 2026-12-29
+    Last Modified   : 2026-12-29
+    Version         : N/A
+    CVEs            : N/A
+    Plugin IDs      : N/A
+    STIG-ID         : WN11-AU-000583
+    Documentation   : https://stigaview.com/products/win11/v2r11/WN11-AU-000583/
+
+.TESTED ON
+    Date(s) Tested  : 
+    Tested By       : 
+    Systems Tested  : VM Microsoft Windows 11 Pro
+    PowerShell Ver. : 
+
+
+
+    
+$path = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\WcmSvc\GroupPolicy'
+if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
+New-ItemProperty -Path $path -Name 'fBlockNonDomain' -PropertyType DWord -Value 1 -Force | Out-Null
