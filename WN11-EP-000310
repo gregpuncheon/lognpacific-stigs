@@ -1,6 +1,6 @@
  <#
 .SYNOPSIS
-   The system must be configured to audit Privilege Use - Sensitive Privilege Use successes.
+   Windows 11 Kernel (Direct Memory Access) DMA Protection must be enabled.
 .NOTES
     Author          : Greg Puncheon
     LinkedIn        : www.linkedin.com/in/greg-p-92555b39a
