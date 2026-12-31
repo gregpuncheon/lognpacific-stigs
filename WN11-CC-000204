@@ -1,0 +1,8 @@
+Powershell Command to implement
+$path = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\DataCollection'
+if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
+New-ItemProperty -Path $path -Name 'LimitEnhancedDiagnosticDataWindowsAnalytics' -PropertyType DWord -Value 1 -Force | Out-Null
+
+Powershell Command to check
+Get-ItemPropertyValue -Path $path -Name 'LimitEnhancedDiagnosticDataWindowsAnalytics'
+It should show 1
