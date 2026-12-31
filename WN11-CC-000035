@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    This PowerShell command ensures that Windows 11 is configured to audit handle manipulation failures.
+    The system must be configured to ignore NetBIOS name release requests except from WINS servers.
 
 .NOTES
     Author          : Greg Puncheon
