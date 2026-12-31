@@ -1,0 +1,11 @@
+
+
+Powershell Command to Implement
+$Path = "HKLM:\SOFTWARE\Policies\Microsoft\Windows\Kernel DMA Protection"
+New-Item -Path $Path -Force | Out-Null
+New-ItemProperty -Path $Path -Name "DeviceEnumerationPolicy" -PropertyType DWord -Value 0 -Force
+
+Powershell to check
+Get-ItemProperty -Path "HKLM:\SOFTWARE\Policies\Microsoft\Windows\Kernel DMA Protection" -Name "DeviceEnumerationPolicy"
+output: DeviceEnumerationPolicy : 0
+
