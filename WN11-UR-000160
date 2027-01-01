@@ -20,4 +20,16 @@
     Systems Tested  : VM Microsoft Windows 11 Pro
     PowerShell Ver. : 
 
-powershell command
+Check
+Verify the effective setting in Local Group Policy Editor.
+Run "gpedit.msc".
+
+Navigate to Local Computer Policy >> Computer Configuration >> Windows Settings >> Security Settings >> Local Policies >> User Rights Assignment.
+
+If any groups or accounts other than the following are granted the "Restore files and directories" user right, this is a finding:
+
+Administrators
+Fix
+Configure the policy value for Computer Configuration >> Windows Settings >> Security Settings >> Local Policies >> User Rights Assignment >> "Restore files and directories" to only include the following groups or accounts:
+
+Administrators
