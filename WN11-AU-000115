@@ -1,4 +1,4 @@
- <#
+<#
 .SYNOPSIS
    The system must be configured to audit Privilege Use - Sensitive Privilege Use successes.
 .NOTES
