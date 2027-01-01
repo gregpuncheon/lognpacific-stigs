@@ -1,1 +1,23 @@
 
+ <#
+.SYNOPSIS
+  The "Restore files and directories" user right must only be assigned to the Administrators group.
+.NOTES
+    Author          : Greg Puncheon
+    LinkedIn        : www.linkedin.com/in/greg-p-92555b39a
+    GitHub          : https://github.com/gregpuncheon
+    Date Created    : 2027-01-01
+    Last Modified   : 2027-01-01
+    Version         : N/A
+    CVEs            : N/A
+    Plugin IDs      : N/A
+    STIG-ID         : WN11-UR-000160
+    Documentation   : https://stigaview.com/products/win11/v2r11/WN11-UR-000160/
+
+.TESTED ON
+    Date(s) Tested  : 2026-01-01
+    Tested By       : Greg Puncheon
+    Systems Tested  : VM Microsoft Windows 11 Pro
+    PowerShell Ver. : 
+
+powershell command
